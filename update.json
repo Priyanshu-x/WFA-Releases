@@ -1,9 +1,9 @@
 {
-  "version": "2.3.0",
+  "version": "2.3.1",
   "minimum_supported_version": "1.0.0",
-  "release_date": "2026-12-31T09:08:24Z",
-  "download_url": "https://github.com/Priyanshu-x/WFA-Releases/releases/download/v2.3.0/WFA-Setup-v2.3.0.exe",
-  "sha256": "f1fcb4a704d518f685351aba61f7a6d13fc596e2c0f89ec40f2f1b09c23035bf",
-  "signature": "cb1c242b4264d6e9d6668bfccab7dac649824ca17e0aa9d4beb21da82c4b92cdef074664ffdb1c9c5e46e82d41a96a705b77af88d06f0d79a8e9758bd2c60801",
+  "release_date": "2026-12-31T11:46:21Z",
+  "download_url": "https://github.com/Priyanshu-x/WFA-Releases/releases/download/v2.3.1/WFA-Setup-v2.3.1.exe",
+  "sha256": "ec22055392ea53602a19c1104f37f6a878691b9ac7b695f584ab712615969401",
+  "signature": "e86dde75aed703e523a96f2b70ab0435ac1a19beba07e832dc44dda97e800d68d4a006274f2ff8a577ef0794f37e4f8713a3f4d802495b51aa8da94f9aad7e0c",
   "release_notes": "Bug fixes and improvements."
 }
