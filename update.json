@@ -1,9 +1,9 @@
 {
-  "version": "2.3.4",
+  "version": "2.3.5",
   "minimum_supported_version": "1.0.0",
-  "release_date": "2027-01-01T12:37:27Z",
-  "download_url": "https://github.com/Priyanshu-x/WFA-Releases/releases/download/v2.3.4/WFA-Setup-v2.3.4.exe",
-  "sha256": "3e694dd55ce5e699b153bc90dfd5032d16a22aeb5e7dd48cf52f4a2186f18ba0",
-  "signature": "588303411b62e28f0fe020d5cf45f2af726c171031846ba2336551dfc822a2d082b6644deda5a239d1d505148198d216b8979c3c6a4c1e2557fa62fc85dd490d",
-  "release_notes": "### Added\n- **Automated Release Notes & Changelog**: `release.yml` and `sign_update.py` now pull structured release notes directly from `CHANGELOG.md` (with automatic `git log` fallback), replacing the generic `\"Bug fixes and improvements.\"` placeholder.\n- **Formatted Update Modal**: Update notifications now render structured Markdown headings, emerald bullet points, and bold highlights instead of raw monospace text.\n\n### Fixed\n- **Windows Installer Hardening**: Added `PrivilegesRequiredOverridesAllowed=dialog` for per-user non-admin installs, enabled `CloseApplications=yes` for smoother upgrades, and replaced `CreateDir` with guarded `ForceDirectories` for pre-install settings backups."
+  "release_date": "2027-01-01T15:46:39Z",
+  "download_url": "https://github.com/Priyanshu-x/WFA-Releases/releases/download/v2.3.5/WFA-Setup-v2.3.5.exe",
+  "sha256": "d9a2993984a65f8f034f654558fc5a83523ee40c6dbc6f074741a219582ecb45",
+  "signature": "4a29fea62674a6d188ae5c0c5f9c4f9e925f9963fa7a4f42b112299a13202cee87502d25d2fdffd4af3ab263837fed93b6bed7885c39ae46228c6353e0689302",
+  "release_notes": "\ufeff- chore(release): bump version to 2.3.5 (build 1270)\n- fix(settings-ui): remove hardcoded user path and persist preferences via API\n- feat(settings): persist preferences to settings.json with dynamic cases_dir\n- feat(installer): bundle synthetic demo case when samples component is selected"
 }
