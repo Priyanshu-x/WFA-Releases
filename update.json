@@ -1,9 +1,9 @@
 {
-  "version": "2.3.5",
+  "version": "2.3.6",
   "minimum_supported_version": "1.0.0",
-  "release_date": "2027-01-01T15:46:39Z",
-  "download_url": "https://github.com/Priyanshu-x/WFA-Releases/releases/download/v2.3.5/WFA-Setup-v2.3.5.exe",
-  "sha256": "d9a2993984a65f8f034f654558fc5a83523ee40c6dbc6f074741a219582ecb45",
-  "signature": "4a29fea62674a6d188ae5c0c5f9c4f9e925f9963fa7a4f42b112299a13202cee87502d25d2fdffd4af3ab263837fed93b6bed7885c39ae46228c6353e0689302",
-  "release_notes": "\ufeff- chore(release): bump version to 2.3.5 (build 1270)\n- fix(settings-ui): remove hardcoded user path and persist preferences via API\n- feat(settings): persist preferences to settings.json with dynamic cases_dir\n- feat(installer): bundle synthetic demo case when samples component is selected"
+  "release_date": "2027-01-01T17:09:30Z",
+  "download_url": "https://github.com/Priyanshu-x/WFA-Releases/releases/download/v2.3.6/WFA-Setup-v2.3.6.exe",
+  "sha256": "9a6269520d9702602ea544c843dd27fb2566376d812b15a5b3e03916dfccc045",
+  "signature": "8b14aa40e88b43e3cb463720e7ccf62b2569addccebcca038b89fc934af4029f3be88fde588cb3262a2cf125f54fe69366f538ee6d1e156bf3482371257fdb06",
+  "release_notes": "### Fixed\n- **Report Generation (`422` Validation Error)**: Fixed `body: Input should be a valid dictionary or object to extract fields from` when generating PDF, HTML, JSON, or Markdown reports. The frontend now sends `{}` instead of `null`, and `POST /api/v1/cases/{id}/reports` accepts both `null` and empty JSON bodies."
 }
