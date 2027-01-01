@@ -1,9 +1,9 @@
 {
-  "version": "2.3.3",
+  "version": "2.3.4",
   "minimum_supported_version": "1.0.0",
-  "release_date": "2027-01-01T05:04:00Z",
-  "download_url": "https://github.com/Priyanshu-x/WFA-Releases/releases/download/v2.3.3/WFA-Setup-v2.3.3.exe",
-  "sha256": "ac5e85b6f57a0fa83b016bb9677785df3fad9372a73d7db06db5c5349a0cbdd6",
-  "signature": "49204e4e7ed42a1fcf601b0136d1cc00381c93e947412c36480eb96c37eaba67b9667c6bcba7f6f7fdc0aa1e1928fde45e01cecdf3cd10fd097add351ee40b08",
-  "release_notes": "Bug fixes and improvements."
+  "release_date": "2027-01-01T12:37:27Z",
+  "download_url": "https://github.com/Priyanshu-x/WFA-Releases/releases/download/v2.3.4/WFA-Setup-v2.3.4.exe",
+  "sha256": "3e694dd55ce5e699b153bc90dfd5032d16a22aeb5e7dd48cf52f4a2186f18ba0",
+  "signature": "588303411b62e28f0fe020d5cf45f2af726c171031846ba2336551dfc822a2d082b6644deda5a239d1d505148198d216b8979c3c6a4c1e2557fa62fc85dd490d",
+  "release_notes": "### Added\n- **Automated Release Notes & Changelog**: `release.yml` and `sign_update.py` now pull structured release notes directly from `CHANGELOG.md` (with automatic `git log` fallback), replacing the generic `\"Bug fixes and improvements.\"` placeholder.\n- **Formatted Update Modal**: Update notifications now render structured Markdown headings, emerald bullet points, and bold highlights instead of raw monospace text.\n\n### Fixed\n- **Windows Installer Hardening**: Added `PrivilegesRequiredOverridesAllowed=dialog` for per-user non-admin installs, enabled `CloseApplications=yes` for smoother upgrades, and replaced `CreateDir` with guarded `ForceDirectories` for pre-install settings backups."
 }
